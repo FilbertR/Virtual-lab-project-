@@ -1,0 +1,151 @@
+/* ==========================================================================
+   Design tokens: the single place for colour, type, spacing, radius, shadow.
+   Light theme is default; dark theme follows the device or data-theme="dark".
+   ========================================================================== */
+
+@font-face { font-family: "Space Grotesk"; font-weight: 500; font-display: swap; src: url("../fonts/space-grotesk-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Space Grotesk"; font-weight: 600; font-display: swap; src: url("../fonts/space-grotesk-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Space Grotesk"; font-weight: 700; font-display: swap; src: url("../fonts/space-grotesk-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Atkinson Hyperlegible"; font-weight: 400; font-display: swap; src: url("../fonts/atkinson-hyperlegible-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Atkinson Hyperlegible"; font-weight: 400; font-style: italic; font-display: swap; src: url("../fonts/atkinson-hyperlegible-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Atkinson Hyperlegible"; font-weight: 700; font-display: swap; src: url("../fonts/atkinson-hyperlegible-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "JetBrains Mono"; font-weight: 400; font-display: swap; src: url("../fonts/jetbrains-mono-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "JetBrains Mono"; font-weight: 500; font-display: swap; src: url("../fonts/jetbrains-mono-latin-500-normal.woff2") format("woff2"); }
+
+:root {
+  /* Typography */
+  --font-display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+
+  --text-xs: 0.875rem;   /* 14px: smallest allowed, labels only */
+  --text-sm: 0.9375rem;  /* 15px */
+  --text-md: 1.0625rem;  /* 17px: body */
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: clamp(1.75rem, 1.4rem + 1.4vw, 2.25rem);
+  --text-3xl: clamp(2.1rem, 1.5rem + 2.6vw, 3.25rem);
+  --text-4xl: clamp(2.5rem, 1.6rem + 3.8vw, 4.25rem);
+
+  /* Spacing scale (4px base) */
+  --s1: 0.25rem; --s2: 0.5rem; --s3: 0.75rem; --s4: 1rem; --s5: 1.5rem;
+  --s6: 2rem; --s7: 3rem; --s8: 4rem; --s9: 6rem;
+
+  --radius-sm: 6px;
+  --radius: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* Colour: warm laboratory neutrals + lab green */
+  --paper: #f5f2ec;
+  --surface: #ffffff;
+  --surface-2: #faf8f4;
+  --sunken: #ece7de;
+  --ink: #16201d;
+  --ink-2: #47524e;
+  --ink-3: #66706c;
+  --line: #e2ddd3;
+  --line-strong: #c9c2b5;
+
+  --accent: #1d6a5a;
+  --accent-strong: #14503f;
+  --accent-soft: #e2efe9;
+  --on-accent: #ffffff;
+
+  --focus: #1658d6;
+  --danger: #b3261e;
+  --danger-soft: #fbe9e7;
+  --success: #1d6a37;
+  --success-soft: #e4f2e8;
+  --warning: #8a5300;
+  --warning-soft: #fbf0dc;
+
+  /* Area accents (muted, AA on white for text) */
+  --area-mechanics: #8f5b14;
+  --area-optics: #255c87;
+  --area-heat: #a3401f;
+  --area-electricity: #534a9b;
+
+  --shadow-1: 0 1px 2px rgb(30 24 12 / 0.06), 0 1px 1px rgb(30 24 12 / 0.04);
+  --shadow-2: 0 2px 6px rgb(30 24 12 / 0.07), 0 10px 24px -8px rgb(30 24 12 / 0.12);
+  --shadow-3: 0 6px 16px rgb(30 24 12 / 0.10), 0 24px 48px -12px rgb(30 24 12 / 0.22);
+
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --dur: 180ms;
+
+  /* The lab is always a dimmed room so light rays read clearly */
+  --lab-room: #121617;
+  --lab-panel: rgb(26 31 33 / 0.94);
+  --lab-panel-solid: #1b2022;
+  --lab-panel-2: #232a2d;
+  --lab-line: rgb(255 255 255 / 0.10);
+  --lab-ink: #eef1ef;
+  --lab-ink-2: #b4bdb9;
+  --lab-accent: #6fd3b8;
+
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #121716;
+    --surface: #1a201f;
+    --surface-2: #1f2625;
+    --sunken: #0e1312;
+    --ink: #eef2f0;
+    --ink-2: #bcc6c2;
+    --ink-3: #9aa5a1;
+    --line: #2c3533;
+    --line-strong: #3d4845;
+    --accent: #5cc4a6;
+    --accent-strong: #84d8bf;
+    --accent-soft: #1d3530;
+    --on-accent: #0b1a16;
+    --focus: #8ab4ff;
+    --danger: #ff8a80;
+    --danger-soft: #3a1a18;
+    --success: #7fd69a;
+    --success-soft: #16301f;
+    --warning: #f2b45a;
+    --warning-soft: #33260f;
+    --area-mechanics: #e0a656;
+    --area-optics: #7fb6e3;
+    --area-heat: #f08a66;
+    --area-electricity: #aba3f0;
+    --shadow-1: 0 1px 2px rgb(0 0 0 / 0.4);
+    --shadow-2: 0 2px 6px rgb(0 0 0 / 0.35), 0 10px 24px -8px rgb(0 0 0 / 0.5);
+    --shadow-3: 0 6px 16px rgb(0 0 0 / 0.4), 0 24px 48px -12px rgb(0 0 0 / 0.6);
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --paper: #121716;
+  --surface: #1a201f;
+  --surface-2: #1f2625;
+  --sunken: #0e1312;
+  --ink: #eef2f0;
+  --ink-2: #bcc6c2;
+  --ink-3: #9aa5a1;
+  --line: #2c3533;
+  --line-strong: #3d4845;
+  --accent: #5cc4a6;
+  --accent-strong: #84d8bf;
+  --accent-soft: #1d3530;
+  --on-accent: #0b1a16;
+  --focus: #8ab4ff;
+  --danger: #ff8a80;
+  --danger-soft: #3a1a18;
+  --success: #7fd69a;
+  --success-soft: #16301f;
+  --warning: #f2b45a;
+  --warning-soft: #33260f;
+  --area-mechanics: #e0a656;
+  --area-optics: #7fb6e3;
+  --area-heat: #f08a66;
+  --area-electricity: #aba3f0;
+  --shadow-1: 0 1px 2px rgb(0 0 0 / 0.4);
+  --shadow-2: 0 2px 6px rgb(0 0 0 / 0.35), 0 10px 24px -8px rgb(0 0 0 / 0.5);
+  --shadow-3: 0 6px 16px rgb(0 0 0 / 0.4), 0 24px 48px -12px rgb(0 0 0 / 0.6);
+  color-scheme: dark;
+}

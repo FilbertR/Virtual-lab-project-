@@ -1,0 +1,394 @@
+[
+  {
+    "slug": "hookes-law",
+    "area": "mechanics",
+    "title": "Hooke's Law",
+    "full_title": "Verification of Hooke's Law",
+    "summary": "Load a spring 50 g at a time, read the pointer and find the spring constant from a graph of force against extension.",
+    "level": "SHS 2",
+    "difficulty": "Easy",
+    "duration": "25 min",
+    "lab_ready": false,
+    "aim": "To verify Hooke's law and determine the spring constant of a helical spring.",
+    "objectives": [
+      "Measure the extension of a spring for increasing loads.",
+      "Show that force is proportional to extension up to the elastic limit.",
+      "Find the spring constant k from the gradient of a graph."
+    ],
+    "concepts": [
+      {"title": "Extension", "body": "The increase in length of the spring: the pointer reading with a load minus the pointer reading with no load."},
+      {"title": "Hooke's law", "body": "Up to the elastic limit, the extension of a spring is directly proportional to the force stretching it."},
+      {"title": "Elastic limit", "body": "Beyond this load the spring no longer returns to its original length. It has a permanent extension."}
+    ],
+    "apparatus": [
+      {"name": "Retort stand, boss and clamp", "note": "Holds the spring firmly at the top."},
+      {"name": "Helical spring", "note": "Springs A (k = 20 N/m) and B (k = 40 N/m), and an unknown spring C."},
+      {"name": "Pointer", "note": "Fixed to the bottom of the spring and read against the metre rule."},
+      {"name": "Metre rule", "note": "Clamped vertically beside the spring; read to 0.1 cm."},
+      {"name": "Mass hanger and slotted masses", "note": "50 g each, added one at a time."},
+      {"name": "Set square", "note": "Helps you read the pointer at eye level."}
+    ],
+    "theory": "When a load of mass m hangs on the spring, its weight F = mg stretches the spring. Within the elastic limit the extension e is directly proportional to F, so a graph of F against e is a straight line through the origin whose gradient is the spring constant k.",
+    "formulae": [
+      {"expr": "F = k e", "say": "F equals k times e", "meaning": "F is the force in newtons, e the extension in metres, k the spring constant in N/m."},
+      {"expr": "F = m g", "say": "F equals m times g", "meaning": "m is the load in kilograms; g = 9.81 N/kg."},
+      {"expr": "e = l − l₀", "say": "e equals l minus l nought", "meaning": "Pointer reading with the load minus the reading with no load."}
+    ],
+    "procedure": [
+      "Hang spring A from the clamp and record the pointer reading with no load.",
+      "Add the 50 g hanger and record the reading. Keep adding 50 g masses up to 300 g, recording each reading.",
+      "Calculate each extension and force, and plot F against e.",
+      "Find the gradient of the straight part of the graph. This is k.",
+      "Continue loading up to 600 g. Note where the graph stops being straight.",
+      "Remove all masses and check whether the spring returns to its original length."
+    ],
+    "safety": ["Keep your feet clear of the stand base in case masses fall.", "Do not overload the spring beyond the range given."],
+    "variables": [
+      {"name": "Load", "kind": "Independent", "symbol": "m (g)", "range": "0 to 600 g in 50 g steps"},
+      {"name": "Extension", "kind": "Dependent", "symbol": "e (cm)", "range": "Measured"},
+      {"name": "Spring used", "kind": "Controlled", "symbol": "k (N/m)", "range": "Same spring for one set of readings"}
+    ],
+    "assumptions": ["The spring itself is light.", "The 50 g hanger counts as part of the load.", "g = 9.81 N/kg."],
+    "expected": ["F against e is a straight line through the origin up to the elastic limit.", "The gradient for spring A is about 20 N/m."]
+  },
+  {
+    "slug": "density",
+    "area": "mechanics",
+    "title": "Determination of Density",
+    "full_title": "Determination of the Density of Solids",
+    "summary": "Weigh regular and irregular solids, find their volume by measurement or water displacement and calculate density.",
+    "level": "SHS 1",
+    "difficulty": "Easy",
+    "duration": "25 min",
+    "lab_ready": false,
+    "aim": "To determine the density of regular and irregular solids.",
+    "objectives": [
+      "Measure mass with an electronic balance.",
+      "Find volume from dimensions or by displacement of water.",
+      "Calculate density and predict which objects float."
+    ],
+    "concepts": [
+      {"title": "Density", "body": "The mass per unit volume of a substance. Each material has its own density, whatever the size of the piece."},
+      {"title": "Displacement", "body": "An irregular solid lowered into water pushes aside its own volume of water, so the rise in the water level equals its volume."},
+      {"title": "Floating", "body": "Objects less dense than water (1.00 g/cm³) float."}
+    ],
+    "apparatus": [
+      {"name": "Electronic balance", "note": "Reads to 0.1 g; has a tare button."},
+      {"name": "Vernier calipers and ruler", "note": "For the sides of regular solids; calipers read to 0.01 cm."},
+      {"name": "Measuring cylinder (100 cm³)", "note": "Read at the bottom of the meniscus, to 1 cm³."},
+      {"name": "Eureka (displacement) can", "note": "Overflow water is caught and measured."},
+      {"name": "Thread", "note": "For lowering objects gently into water."},
+      {"name": "Solids", "note": "Aluminium cube, copper cylinder, iron bolt, glass marble, wooden block, cork and a stone."}
+    ],
+    "theory": "Density is mass divided by volume. For a regular solid, volume is calculated from its measured dimensions. For an irregular solid, the volume equals the volume of water it displaces.",
+    "formulae": [
+      {"expr": "ρ = m / V", "say": "rho equals m over V", "meaning": "Density in g/cm³ from mass in g and volume in cm³."},
+      {"expr": "V = V₂ − V₁", "say": "V equals V two minus V one", "meaning": "Water level after minus water level before."},
+      {"expr": "1 g/cm³ = 1000 kg/m³", "say": "one gram per cubic centimetre equals one thousand kilograms per cubic metre", "meaning": "Unit conversion."}
+    ],
+    "procedure": [
+      "Place the aluminium cube on the balance and record its mass.",
+      "Measure its sides with the calipers and calculate its volume.",
+      "Calculate its density.",
+      "Fill the measuring cylinder to 50 cm³, lower the iron bolt in on a thread and record the new level.",
+      "Calculate the volume and density of the bolt.",
+      "Compare your values with the accepted densities and predict which objects float."
+    ],
+    "safety": ["Lower objects gently so the cylinder does not crack.", "Wipe up spilled water."],
+    "variables": [
+      {"name": "Object", "kind": "Independent", "symbol": "–", "range": "Seven objects"},
+      {"name": "Mass and volume", "kind": "Measured", "symbol": "m (g), V (cm³)", "range": "Balance and cylinder"},
+      {"name": "Density", "kind": "Calculated", "symbol": "ρ (g/cm³)", "range": "–"}
+    ],
+    "assumptions": ["Objects do not absorb water.", "Water density is 1.00 g/cm³."],
+    "expected": ["Aluminium about 2.70 g/cm³, iron about 7.87 g/cm³.", "Wood and cork float in water."]
+  },
+  {
+    "slug": "laws-of-reflection",
+    "area": "optics",
+    "title": "Laws of Reflection",
+    "full_title": "Verification of the Laws of Reflection",
+    "summary": "Shine a ray at a plane mirror, measure the angles of incidence and reflection and show that they are equal.",
+    "level": "SHS 1 · Activity 4.1",
+    "difficulty": "Easy",
+    "duration": "20 min",
+    "lab_ready": true,
+    "aim": "To verify that the angle of incidence is equal to the angle of reflection for a plane mirror.",
+    "objectives": [
+      "Draw the normal at the point of incidence.",
+      "Measure the angle of incidence and the angle of reflection with a protractor.",
+      "Show that i = r for a range of angles and plot r against i."
+    ],
+    "concepts": [
+      {"title": "The normal", "body": "A line drawn at 90° to the mirror at the point where the ray strikes it. All angles in optics are measured from the normal, not from the mirror."},
+      {"title": "Angle of incidence, i", "body": "The angle between the incident ray and the normal."},
+      {"title": "Angle of reflection, r", "body": "The angle between the reflected ray and the normal."},
+      {"title": "First law", "body": "The incident ray, the reflected ray and the normal at the point of incidence all lie in the same plane."},
+      {"title": "Second law", "body": "The angle of incidence is equal to the angle of reflection."}
+    ],
+    "apparatus": [
+      {"name": "Ray box with single slit", "note": "Produces one narrow ray. Can be swapped for a laser pointer.", "icon": "ray-box"},
+      {"name": "Plane mirror in holder", "note": "Stands upright on the paper along the mirror line.", "icon": "mirror"},
+      {"name": "Drawing board and paper", "note": "The mirror line and normal are drawn in pencil.", "icon": "board"},
+      {"name": "Protractor", "note": "Centred on the point of incidence to measure angles to 1°.", "icon": "protractor"},
+      {"name": "Ruler", "note": "For drawing and measuring ray lines.", "icon": "ruler"},
+      {"name": "Optical pins", "note": "For the pin method: pins placed on a ray line appear in line.", "icon": "pin"}
+    ],
+    "theory": "Light travels in straight lines. When a ray strikes a plane mirror it is reflected so that the angle between the reflected ray and the normal equals the angle between the incident ray and the normal. If the mirror is turned through an angle α while the incident ray stays fixed, the reflected ray turns through 2α.",
+    "formulae": [
+      {"expr": "i = r", "say": "i equals r", "meaning": "Angle of incidence equals angle of reflection, both measured from the normal."},
+      {"expr": "deviation = 180° − 2i", "say": "deviation equals 180 degrees minus 2 i", "meaning": "How much the ray's direction changes at the mirror."},
+      {"expr": "mirror turns α → reflected ray turns 2α", "say": "if the mirror turns by alpha, the reflected ray turns by two alpha", "meaning": "Extension result."}
+    ],
+    "procedure": [
+      "Draw the mirror line and a normal on the paper. Stand the mirror on the line.",
+      "Set the ray box so the incident ray strikes the mirror where the normal meets it, at i = 20°.",
+      "Mark the reflected ray with two crosses, then measure r with the protractor.",
+      "Record i and r. Repeat for 30°, 40°, 50°, 60° and 70°.",
+      "Plot r against i and draw the line of best fit.",
+      "State your conclusion about i and r."
+    ],
+    "safety": ["Never look directly into a laser beam or point it at anyone.", "Handle the glass mirror by its holder; edges can be sharp."],
+    "variables": [
+      {"name": "Angle of incidence", "kind": "Independent", "symbol": "i (°)", "range": "0° to 85°, step 1°"},
+      {"name": "Angle of reflection", "kind": "Dependent", "symbol": "r (°)", "range": "Measured to 1°"},
+      {"name": "Mirror and point of incidence", "kind": "Controlled", "symbol": "–", "range": "Kept fixed"}
+    ],
+    "assumptions": ["Rays are thin straight lines (geometric optics).", "The mirror is flat and reflects all the light at its silvered surface, which stands on the mirror line.", "Angles are read to the nearest 1° unless you change the protractor precision."],
+    "expected": ["r equals i for every angle, within 1°.", "r against i is a straight line through the origin with gradient 1.", "At i = 0° the ray reflects straight back along the normal."]
+  },
+  {
+    "slug": "snells-law",
+    "area": "optics",
+    "title": "Refractive Index by Snell's Law",
+    "full_title": "Determination of Refractive Index Using Snell's Law",
+    "summary": "Trace a ray through a rectangular glass block and find n from a graph of sin i against sin r.",
+    "level": "SHS 2",
+    "difficulty": "Medium",
+    "duration": "30 min",
+    "lab_ready": false,
+    "aim": "To determine the refractive index of glass using Snell's law.",
+    "objectives": [
+      "Trace a ray through a rectangular glass block.",
+      "Measure angles of incidence and refraction.",
+      "Find n from the gradient of sin i against sin r."
+    ],
+    "concepts": [
+      {"title": "Refraction", "body": "Light changes direction at a boundary because its speed changes."},
+      {"title": "Towards the normal", "body": "Entering a denser medium, the ray bends towards the normal; leaving it, the ray bends away."},
+      {"title": "Lateral displacement", "body": "The ray leaving a rectangular block is parallel to the incident ray but shifted sideways."}
+    ],
+    "apparatus": [
+      {"name": "Rectangular glass block", "note": "About 10 cm × 6 cm, n = 1.50."},
+      {"name": "Ray box or optical pins", "note": "Gives the incident ray."},
+      {"name": "Drawing board, paper, protractor and ruler", "note": "To trace and measure the rays."}
+    ],
+    "theory": "For light passing from air into a material, sin i / sin r is a constant called the refractive index n of the material. More generally n₁ sin θ₁ = n₂ sin θ₂.",
+    "formulae": [
+      {"expr": "n₁ sin θ₁ = n₂ sin θ₂", "say": "n one sine theta one equals n two sine theta two", "meaning": "Snell's law at a boundary."},
+      {"expr": "n = sin i / sin r", "say": "n equals sine i over sine r", "meaning": "From air into the material."},
+      {"expr": "sin c = 1 / n", "say": "sine c equals one over n", "meaning": "Critical angle (extension)."}
+    ],
+    "procedure": [
+      "Place the glass block on the paper and draw round it. Draw a normal on one long side.",
+      "Direct a ray at the normal point at i = 20°. Mark where the ray leaves the block.",
+      "Remove the block and join the points to draw the refracted ray. Measure r.",
+      "Repeat for i = 30° to 70°.",
+      "Plot sin i against sin r and find the gradient, n."
+    ],
+    "safety": ["Glass blocks are heavy; keep them away from the bench edge."],
+    "variables": [
+      {"name": "Angle of incidence", "kind": "Independent", "symbol": "i (°)", "range": "0° to 89°"},
+      {"name": "Angle of refraction", "kind": "Dependent", "symbol": "r (°)", "range": "Measured"},
+      {"name": "Block material", "kind": "Controlled", "symbol": "n", "range": "Glass, perspex, water"}
+    ],
+    "assumptions": ["One colour of light (no dispersion).", "Block faces are flat and parallel."],
+    "expected": ["At i = 30°, r ≈ 19.5° for glass.", "sin i against sin r is a straight line with gradient about 1.50."]
+  },
+  {
+    "slug": "apparent-depth",
+    "area": "optics",
+    "title": "Apparent Depth",
+    "full_title": "Determination of Refractive Index by the Apparent Depth Method",
+    "summary": "Use a search pin and no-parallax to locate the image of a coin under water and compare real and apparent depth.",
+    "level": "SHS 2",
+    "difficulty": "Medium",
+    "duration": "30 min",
+    "lab_ready": false,
+    "aim": "To determine the refractive index of water using real and apparent depth.",
+    "objectives": [
+      "Locate an image by the method of no parallax.",
+      "Measure real and apparent depth.",
+      "Find n from a graph of real depth against apparent depth."
+    ],
+    "concepts": [
+      {"title": "Apparent depth", "body": "An object under water appears closer to the surface because light bends away from the normal as it leaves the water."},
+      {"title": "No parallax", "body": "When the search pin and the image stay together as you move your eye, the pin is at the image position."}
+    ],
+    "apparatus": [
+      {"name": "Tall beaker", "note": "Clear sides, holds up to 20 cm of liquid."},
+      {"name": "Coin or object pin", "note": "Lies on the bottom of the beaker."},
+      {"name": "Search pin on a clamp", "note": "Moved up and down beside the beaker."},
+      {"name": "Metre rule and retort stand", "note": "To read depths to 0.1 cm."}
+    ],
+    "theory": "For near-normal viewing, the refractive index of a liquid equals the real depth of an object divided by its apparent depth.",
+    "formulae": [
+      {"expr": "n = real depth / apparent depth", "say": "n equals real depth over apparent depth", "meaning": "For viewing from directly above."},
+      {"expr": "displacement = d (1 − 1/n)", "say": "displacement equals d times one minus one over n", "meaning": "How far the image is raised."}
+    ],
+    "procedure": [
+      "Place the coin at the bottom of the beaker and pour water to a depth of 8 cm.",
+      "Look down from above and move the search pin until it shows no parallax with the image of the coin.",
+      "Measure the apparent depth from the surface to the search pin.",
+      "Repeat for depths of 10, 12, 14 and 16 cm.",
+      "Plot real depth against apparent depth and find the gradient, n."
+    ],
+    "safety": ["Wipe up spilled liquids immediately."],
+    "variables": [
+      {"name": "Real depth", "kind": "Independent", "symbol": "d (cm)", "range": "4 to 20 cm"},
+      {"name": "Apparent depth", "kind": "Dependent", "symbol": "a (cm)", "range": "Measured"},
+      {"name": "Liquid", "kind": "Controlled", "symbol": "n", "range": "Water, paraffin, glycerine"}
+    ],
+    "assumptions": ["Viewing is from directly above.", "The base of the beaker is thin."],
+    "expected": ["For water, 12.0 cm real depth appears as about 9.0 cm.", "The graph is a straight line with gradient about 1.33."]
+  },
+  {
+    "slug": "heating-rates",
+    "area": "heat",
+    "title": "Heating Rates of Materials",
+    "full_title": "Comparison of the Heating Rates of Different Materials",
+    "summary": "Heat equal masses of water, oil, sand and metals with identical heaters and compare how fast they warm up.",
+    "level": "SHS 2",
+    "difficulty": "Easy",
+    "duration": "25 min",
+    "lab_ready": false,
+    "aim": "To compare the rates at which different materials heat up when supplied with the same power.",
+    "objectives": [
+      "Record temperature against time for different materials.",
+      "Compare heating rates from the gradients of the graphs.",
+      "Link the result to specific heat capacity and land and sea breezes."
+    ],
+    "concepts": [
+      {"title": "Specific heat capacity", "body": "The heat needed to raise the temperature of 1 kg of a substance by 1 °C."},
+      {"title": "Same heat, different rise", "body": "With equal power and mass, a material with a smaller c warms faster."}
+    ],
+    "apparatus": [
+      {"name": "Identical immersion heaters", "note": "Equal power, default 100 W."},
+      {"name": "Identical containers", "note": "1 kg of each sample."},
+      {"name": "Thermometers", "note": "Read to 0.5 °C."},
+      {"name": "Stopwatch, stirrers and lagging", "note": "For timing, uniform temperature and less heat loss."}
+    ],
+    "theory": "Each sample receives the same power P. Its temperature rises at a rate P / (mc) at first, and more slowly later as it loses heat to the room.",
+    "formulae": [
+      {"expr": "Q = P t = m c Δθ", "say": "Q equals P t equals m c delta theta", "meaning": "Energy supplied and temperature rise."},
+      {"expr": "rate = P / (m c)", "say": "rate equals P over m c", "meaning": "Starting rate of temperature rise."}
+    ],
+    "procedure": [
+      "Set up 1 kg of water and 1 kg of sand at room temperature.",
+      "Switch both heaters on together and start the clock.",
+      "Record both temperatures every 30 seconds for 10 minutes.",
+      "Plot both on one graph. Which heats faster?",
+      "Repeat with cooking oil or aluminium."
+    ],
+    "safety": ["Do not touch heaters or hot containers.", "Switch heaters off before removing them from the liquid."],
+    "variables": [
+      {"name": "Material", "kind": "Independent", "symbol": "c", "range": "Water, oil, sand, aluminium, copper"},
+      {"name": "Temperature", "kind": "Dependent", "symbol": "θ (°C)", "range": "Measured every 30 s"},
+      {"name": "Power, mass, time", "kind": "Controlled", "symbol": "P, m, t", "range": "Same for every sample"}
+    ],
+    "assumptions": ["Equal masses and identical heaters.", "Each sample is stirred so its temperature is uniform."],
+    "expected": ["Water heats slowest (about 1.4 °C per minute with 100 W).", "Sand and metals heat much faster."]
+  },
+  {
+    "slug": "specific-heat-capacity",
+    "area": "heat",
+    "title": "Specific Heat Capacity (Mixtures)",
+    "full_title": "Specific Heat Capacity of a Solid by the Method of Mixtures",
+    "summary": "Transfer a hot metal into water in a calorimeter and use heat lost = heat gained to find its specific heat capacity.",
+    "level": "SHS 2",
+    "difficulty": "Medium",
+    "duration": "30 min",
+    "lab_ready": false,
+    "aim": "To determine the specific heat capacity of a solid by the method of mixtures.",
+    "objectives": [
+      "Measure masses and temperatures before and after mixing.",
+      "Apply the principle heat lost = heat gained.",
+      "Explain why a slow transfer gives a low value."
+    ],
+    "concepts": [
+      {"title": "Heat lost = heat gained", "body": "With negligible losses, the heat lost by the hot solid equals the heat gained by the water and calorimeter."},
+      {"title": "Final temperature", "body": "Solid, water and calorimeter end at the same temperature."}
+    ],
+    "apparatus": [
+      {"name": "Copper calorimeter with lid and stirrer", "note": "Mass 0.1 kg, c = 390 J/(kg °C), in a lagging jacket."},
+      {"name": "Boiling water bath", "note": "Heats the solid to about 100 °C."},
+      {"name": "Thermometers and balance", "note": "Read to 0.5 °C and 0.1 g."},
+      {"name": "Metal solid on a thread", "note": "Aluminium, iron, copper, brass or unknown."}
+    ],
+    "theory": "The hot solid cools from θ_s to θ_f while the water and calorimeter warm from θ_w to θ_f. Equating heat lost and heat gained lets you calculate c for the solid.",
+    "formulae": [
+      {"expr": "m_s c_s (θ_s − θ_f) = (m_w c_w + m_c c_c)(θ_f − θ_w)", "say": "heat lost by the solid equals heat gained by water and calorimeter", "meaning": "Principle of mixtures."}
+    ],
+    "procedure": [
+      "Weigh the empty calorimeter, add about 200 g of water and weigh again. Record θ_w.",
+      "Weigh the solid and hang it in boiling water until it reaches about 100 °C.",
+      "Transfer it quickly into the calorimeter and replace the lid.",
+      "Stir and record the highest steady temperature θ_f.",
+      "Calculate c for the solid and compare with the accepted value."
+    ],
+    "safety": ["Use tongs or the thread to move the hot solid.", "Keep the boiling water bath stable on the tripod."],
+    "variables": [
+      {"name": "Solid", "kind": "Independent", "symbol": "c_s", "range": "Five metals"},
+      {"name": "Final temperature", "kind": "Dependent", "symbol": "θ_f (°C)", "range": "Measured"},
+      {"name": "Masses and starting temperatures", "kind": "Controlled", "symbol": "m, θ", "range": "Recorded"}
+    ],
+    "assumptions": ["Negligible heat loss to the surroundings after mixing (lagged calorimeter with lid).", "c of water = 4200 J/(kg °C)."],
+    "expected": ["Aluminium (0.1 kg at 100 °C) into 0.2 kg water at 28 °C gives θ_f ≈ 34.7 °C.", "A slow transfer gives a value of c that is too low."]
+  },
+  {
+    "slug": "ohms-law",
+    "area": "electricity",
+    "title": "Ohm's Law",
+    "full_title": "Verification of Ohm's Law",
+    "summary": "Change the voltage across a resistor, record the current and show that V is proportional to I.",
+    "level": "SHS 2",
+    "difficulty": "Easy",
+    "duration": "25 min",
+    "lab_ready": false,
+    "aim": "To verify Ohm's law and determine the resistance of a resistor.",
+    "objectives": [
+      "Connect an ammeter in series and a voltmeter in parallel.",
+      "Record pairs of V and I.",
+      "Find R from the gradient of V against I."
+    ],
+    "concepts": [
+      {"title": "Ohm's law", "body": "For a metallic conductor at constant temperature, the current is directly proportional to the potential difference across it."},
+      {"title": "Meter connections", "body": "An ammeter goes in series; a voltmeter goes in parallel across the component."}
+    ],
+    "apparatus": [
+      {"name": "Variable DC power supply", "note": "0 to 12 V in 0.5 V steps."},
+      {"name": "Fixed resistors", "note": "5, 10, 20, 47, 100 Ω and an unknown resistor."},
+      {"name": "Ammeter and voltmeter", "note": "Read to 0.01 A and 0.1 V."},
+      {"name": "Switch, rheostat and wires", "note": "To control and complete the circuit."}
+    ],
+    "theory": "If the temperature of the conductor stays constant, V / I is constant. This constant is the resistance R, the gradient of the graph of V against I.",
+    "formulae": [
+      {"expr": "V = I R", "say": "V equals I times R", "meaning": "V in volts, I in amperes, R in ohms."}
+    ],
+    "procedure": [
+      "Connect the supply, switch, ammeter and 10 Ω resistor in series, with the voltmeter across the resistor.",
+      "Close the switch, set 1 V and record V and I.",
+      "Increase the voltage in 1 V steps up to 6 V, recording each pair.",
+      "Plot V against I and find the gradient.",
+      "Replace the resistor with the unknown one and find its resistance."
+    ],
+    "safety": ["Open the switch between readings so the resistor does not heat up.", "Never connect an ammeter directly across the supply."],
+    "variables": [
+      {"name": "Voltage", "kind": "Independent", "symbol": "V (V)", "range": "0 to 12 V"},
+      {"name": "Current", "kind": "Dependent", "symbol": "I (A)", "range": "Measured"},
+      {"name": "Resistance and temperature", "kind": "Controlled", "symbol": "R (Ω)", "range": "Fixed resistor"}
+    ],
+    "assumptions": ["Meters are near-ideal.", "The resistor does not heat up."],
+    "expected": ["6.0 V across 10 Ω gives 0.60 A.", "V against I is a straight line through the origin with gradient R."]
+  }
+]
